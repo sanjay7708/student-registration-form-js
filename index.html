@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <form method="post" class="userdata" id="studentForm">
+        <h2>User Register Form</h2>
+        <div class="input-data">
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" placeholder="firstname" required>
+        </div>
+        <div class="input-data">
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" placeholder="Last Name" required>
+        </div>
+        <div class="input-data">
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Email" required>
+        </div>
+        <div class="input-data">
+            <label for="address">Address:</label>
+            <textarea id="address" placeholder="Enter your address" required></textarea>
+        </div>
+        <div class="input-data">
+            <label for="pincode">Pincode:</label>
+            <input type="text" id="pincode" placeholder="Pin code" pattern="[0-9]{6}" maxlength="6" required>
+
+        </div>
+        <div class="input-data">
+            <label>Gender:</label>
+
+            <div>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </div>
+        </div>
+        <div class="input-data">
+            <label for="state">State</label>
+            <select name="" id="state" required>
+                <option value="">Select Option</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Andra pradesh">Andra pradesh</option>
+                <option value="Karnataka">Karnataka</option>
+            </select>
+
+        </div>
+        <div class="input-data">
+            <label for="country">Country:</label>
+            <select id="country" required>
+                <option value="">Select Country</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+            </select>
+
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+    <h2>Submitted Student Details</h2>
+
+    <div class="table-container">
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>S.No</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                    <th>Address</th>
+                    <th>Pincode</th>
+                    <th>Gender</th>
+                    <th>State</th>
+                    <th>Country</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentData">
+
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

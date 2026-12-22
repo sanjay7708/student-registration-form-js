@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background-color: #0e0108;
+    padding: 30px;
+}
+
+.userdata{
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.userdata h2{
+    text-align: center;
+     margin-bottom: 25px;
+}
+
+.input-data{
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-data input,
+.input-data textarea,
+.input-data select{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.input-data textarea{
+    resize: vertical;
+    min-height: 80px;
+}
+
+.input-data input[type="radio"] {
+    width: auto;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+.table-container{
+    width: 100%;
+    color: white;
+    overflow: auto;
+
+}
+
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+#studentData{
+    color: black;
+}
+th {
+    background-color: #2563eb;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+
+
+/* media query */
+
+@media(max-width:768px){
+    body{
+        padding: 20px 15px;
+    }
+    .userdata{
+        max-width: 100%;
+        padding: 25px;
+    }
+    .userdata h2,
+    body > h2 {
+        font-size: 22px;
+    }
+    th,td{
+        padding: 10px;
+        font-size: 13px;
+        
+    }
+}
+
+
+/* mobile responsive */
+
+@media(max-width:480px){
+    body{
+        padding: 15px 10px;
+    }
+    .userdata{
+        padding: 20px 15px;
+        margin-top: 10px;
+    }
+    .userdata h2,
+    body > h2 {
+        font-size: 19px;
+    }
+
+    .input-data{
+        margin-bottom: 15px;
+    }
+
+    .input-data input,
+    .input-data textarea,
+    .input-data select {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .input-data div {
+        gap: 8px;
+    }
+
+    button {
+        padding: 11px;
+        font-size: 15px;
+    }
+
+    th, td {
+        padding: 9px;
+        font-size: 12px;
+    }
+}
